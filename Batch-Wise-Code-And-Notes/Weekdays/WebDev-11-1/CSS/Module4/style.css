@@ -1,0 +1,39 @@
+#heading {
+  color: brown; /*named color's */
+
+  /* color: hsl(52, 100%, 50%) */
+
+  /* you can apply one color with different units like rgb, hsl, hexadecimal values */
+
+  letter-spacing: 2px;
+  /* adds the space between the indivisual letter's */
+}
+
+#para {
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* first one is getting applied and others are just fallback fonts */
+
+  font-size: larger;
+  /* this property is responsible for font-sizing */
+
+  font-weight: bolder; /* decides font weight */
+}
+
+p {
+  line-height: 2.5;
+
+  /* this defines the height between the multiple lines */
+}
+
+#para3 {
+  text-decoration: line-through;
+
+  /* this property represents decoration for the given text */
+}
+
+#para2 {
+  text-transform: uppercase;
+
+  /* trasforms the text into lowercase, uppercase and capatalize  */
+}
