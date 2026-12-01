@@ -1,0 +1,21 @@
+/* #card {
+  border: 2px solid red;
+  /* shorthand properties 
+  padding: 20px; 
+  margin: 20px;
+  background-color: bisque;
+}
+ */
+
+
+ /* indivisual level properties - acting as clockwise */
+
+ #card { 
+
+
+border: 2px solid red;
+padding: 20px 40px 20px 40px;
+margin: 20px 40px 20px 40px;
+background-color: yellow;
+
+ }
