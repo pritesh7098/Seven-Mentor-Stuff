@@ -1,7 +1,7 @@
 This is React batch 
 Time 1.30 - 3.30 
 
-Repo Link : 
+Repo Link : https://github.com/pritesh7098/Seven-Mentor-Stuff/tree/Master/Batch-Wise-Code-And-Notes/Weekdays/React-1.30
 
 Recording Drive Link :https://drive.google.com/drive/folders/1hYVw45W7-1vryvmPKiyds_5-7j3sj3bq?usp=sharing
 
