@@ -1,0 +1,42 @@
+/* h1 {
+  background-color: yellow;
+}
+
+p {
+  background-color: antiquewhite;
+
+  display: block;
+}
+
+#span1 { 
+
+background-color: blueviolet;
+
+}
+
+#span2 { 
+
+    background-color: brown;
+
+}
+
+span { 
+
+    display: block;
+
+} */
+
+/* even the span is inline level element we can still make it block element with display property */
+
+#inline-block {
+  display: inline-block;
+  background-color: yellow;
+  border: 2px solid red;
+}
+
+h2 {
+  display: visible;
+  visibility: hidden;
+}
+
+/* none - disppeared from the page layout and visibility - hidden : hide it for some time  */
