@@ -1,0 +1,80 @@
+/* be default styles  */
+
+#btn {
+  background-color: azure;
+}
+
+/* when hovering on element */
+
+#btn:hover {
+  border: 2px solid red;
+  padding: 4px;
+  background-color: bisque;
+}
+
+/* Active pseudo class */
+
+#btn2:active {
+  background-color: brown;
+}
+
+input:focus {
+  background-color: antiquewhite;
+  padding: 6px;
+  margin: 6px;
+  border: 2px solid red;
+}
+
+#password:focus {
+  background-color: blueviolet;
+}
+
+/* first child pseudo class */
+
+li:first-child {
+  color: brown;
+}
+
+li:last-child {
+  color: green;
+}
+
+/* nth child - it directly styles the element with number */
+
+li:nth-child(2) {
+  color: orange;
+}
+
+/* ------------------------- */
+
+#para::first-letter {
+  color: purple;
+  font-size: x-large;
+  font-style: italic;
+}
+
+#para2::first-line {
+  color: brown;
+  font-style: italic;
+}
+
+h2::before {
+  content: "🧯";
+}
+
+h2::after { 
+
+    content: ">";
+
+}
+
+
+/* selection pseudo element  */
+
+#selection::selection { 
+
+    background-color: yellow;
+    border: 2px solid red;
+    padding: 4px;
+
+}
