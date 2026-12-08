@@ -1,0 +1,24 @@
+/* This is external css file which styles the element present in HTMl Files */
+
+h2 {
+  background-color: red;
+  font-style: italic;
+}
+
+/* p {
+  background-color: aquamarine;
+
+  font-size: medium;
+} */
+
+#para2 {
+  background-color: blueviolet;
+}
+
+/* id selector - uniquely identifies the html element */
+
+#para3 { 
+
+background-color: blue;
+
+}
