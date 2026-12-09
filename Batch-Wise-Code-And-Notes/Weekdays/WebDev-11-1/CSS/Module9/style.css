@@ -1,0 +1,57 @@
+/*  #head2 {
+  background-color: antiquewhite;
+
+  position: static;
+
+  /* even you don't mention the position as an static it will concider as a static only  
+
+  top: 20;
+  bottom: 20;
+  left: 40;
+  right: 40;
+}  */
+
+/* #box {
+  border: 2px solid red;
+  padding: 20px;
+  background-color: yellow;
+
+  position: relative;
+
+  top: 20px;
+  left: 20px;
+  bottom: 20px;
+  right: 20px;
+} */
+
+#parent {
+  border: 3px solid green;
+  width: 400px;
+  height: 200px;
+  position: relative;
+}
+
+#child {
+  border: 3px solid red;
+  width: 200px;
+  height: 100px;
+  background-color: antiquewhite;
+
+  position: absolute;
+  top: 40px;
+  left: 90px;
+}
+
+/* #fixedBtn {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  padding: 20px;
+  border: 3px solid green;
+} */
+
+#fixedBtn {
+  position: sticky;
+  top: 0;
+}
