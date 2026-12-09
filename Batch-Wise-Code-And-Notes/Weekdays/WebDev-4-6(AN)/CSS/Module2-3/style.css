@@ -1,0 +1,66 @@
+/* * {
+  background-color: gray;
+}
+
+
+/* universal selects used to reset the browser styles  
+
+.para {
+  background-color: aqua;
+}
+
+#para2 {
+  background-color: yellow;
+}
+
+#item2 {
+  color: orange;
+}
+
+.parent {
+  color: brown;
+  background-color: antiquewhite;
+}
+ */
+
+/* group selector - it groups the elements and styles it*/
+
+/* h1,
+h2,
+h3 {
+  color: blueviolet;
+}
+ */
+
+/* descendent selector - here the h2 under the div tags targetted rather than every h2 element on a webpage */
+
+div h2 {
+  color: brown;
+  background-color: yellow;
+}
+
+/* try one more with unordered list  */
+
+/* child selector  */
+
+/* div > p {
+  background-color: aqua;
+}
+ */
+
+/* adjecent sibling selector - it targets sibling just after the main element */
+
+/* h2 + p { 
+
+    background-color: chocolate;
+    color: red;
+
+} */
+
+/* general sibling selector */ 
+
+h2 ~ p { 
+
+background-color: brown;
+
+}
