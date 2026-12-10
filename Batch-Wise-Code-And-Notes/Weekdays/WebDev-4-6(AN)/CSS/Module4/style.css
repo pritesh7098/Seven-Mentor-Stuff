@@ -1,0 +1,26 @@
+#para {
+  color: red; /* named colors */
+  color: rgb(rgb(237, 93, 93)); /* rgb coloring  */
+
+  /* apart from named and rgb colors you can use another notations as well */
+}
+
+#heading {
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+
+  font-size: xx-large;
+
+  font-weight: normal;
+
+  /* here the first font will get applied and the other's are fallback fonts , if first doesen't work the other will get applied  */
+}
+
+/* try to apply the font family to any paragraph */
+
+p {
+  line-height: 2;
+  letter-spacing: 5px;
+  word-spacing: 5px;
+
+  /* line height represents the height between two or more lines */
+}
