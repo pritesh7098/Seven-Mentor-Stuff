@@ -1,0 +1,10 @@
+body {
+  background-color: gray;
+}
+
+p {
+  border: 2px solid red;
+  padding: 20px 30px 40px 20px; /* shorthand property */
+  margin: 20px;
+  background-color: yellow;
+}
