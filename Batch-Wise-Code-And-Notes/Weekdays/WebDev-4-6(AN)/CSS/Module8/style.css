@@ -1,0 +1,50 @@
+body {
+  background-color: gray;
+}
+
+/* heading, divs and paragraphs are block level element and always starts on a new line and takes full width available */
+
+#heading {
+  background-color: yellow;
+  display: inline;
+}
+
+#para {
+  background-color: aquamarine;
+  display: block;
+}
+
+/* --------- */
+
+/* inline level elements stays on the same line and take only required width */
+
+#span1 {
+  background-color: aqua;
+  display: block;
+}
+
+#span2 {
+  background-color: blueviolet;
+  display: block;
+}
+
+/* ----------- */
+
+/* Inline-block - combines the property of block and inliene elements */
+
+#Box {
+  border: 2px solid black;
+  background-color: bisque;
+  padding: 20px;
+  margin: 20px;
+
+  display: block;
+  visibility: hidden;
+
+  /* none means it completely removes the element from page layout   */
+
+  /* visibility : hidden means it temporory hides the element but still preserve it's space */
+
+  height: 80px;
+  width: 140px;
+}
