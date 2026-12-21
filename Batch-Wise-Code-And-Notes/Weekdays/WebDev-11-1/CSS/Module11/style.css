@@ -1,0 +1,58 @@
+/* Container holding 3 boxes  */
+
+#container {
+  border: 2px solid black;
+  padding: 80px;
+  background-color: antiquewhite;
+
+  /* Grid property  */
+
+  display: grid;
+
+  /* rows and cols */
+  grid-template-rows: 100px 100px 100px;
+  grid-template-columns: 100px 100px 100px;
+}
+
+/* properties applied to boxes */
+
+.Box {
+  border: 2px solid red;
+  padding: 20px;
+  /*   height: 50px;
+  width: 50px; */
+}
+
+/* Targetting the indivisual boxes */
+
+.Box1 {
+  background-color: yellow;
+  grid-row-start: 1;
+  grid-column-start: 1;
+  grid-row-end: 1;
+  grid-column-end: 4;
+}
+
+.Box2 {
+  background-color: aqua;
+  grid-row-start: 2;
+  grid-column-start: 2;
+  grid-row-end: 2;
+  grid-column-end: 4;
+}
+
+.Box3 {
+  background-color: brown;
+/*   grid-row-start: 2;
+  grid-column-start: 1;
+  grid-row-end: 4;
+  grid-column-end: 1; */
+
+  grid-row: 2/4;
+  grid-column: 1/1;
+
+  /* short hand properties */
+
+}
+
+/* This are called as long form properties but instead of that you can use short hand properties  */
