@@ -1,0 +1,58 @@
+body {
+  background-color: gray;
+}
+
+/* styling the box */
+
+#container {
+  border: 2px solid black;
+  padding: 20px;
+  margin: 20px;
+  background-color: aqua;
+  width: 200px;
+  height: 200px;
+
+  /* position: static; static is by default position */
+
+  /*  position: relative;
+  top: 20px;
+  left: 80px; */
+
+  /* you can move the element anywhere with relative property and the space/position will get reserved */
+
+  position: relative;
+  top: 20px;
+  left: 20px;
+
+  /* if you have one box so the container is parent for it  and for the container you have a document body as parent  */
+}
+
+#innerBox {
+  position: absolute;
+  border: 2px solid red;
+  padding: 10px;
+  margin: 10px;
+  background-color: bisque;
+  width: 80px;
+  height: 40px;
+
+  top: 80px;
+  left: 50px;
+}
+
+#btn {
+  /* fixed position - basically fixed the element relative to the browser window */
+
+  position: sticky;
+  top: 0;
+
+}
+
+
+/* h1 { 
+
+position: fixed;
+top: 0
+;
+
+} */
