@@ -1,0 +1,58 @@
+#container {
+  border: 2px solid;
+  padding: 20px;
+  margin: 20px;
+  background-color: antiquewhite;
+  width: 600px;
+  height: 600px;
+
+  /* flexbox property */
+
+  display: flex;
+
+  /* FLEX DIRECTION */
+
+  flex-direction: row;
+
+  /*  flex-direction: column; */
+
+  /* flex-reverese */
+
+  /* flex-direction: row-reverse;
+ */
+  /* flex-direction: column-reverse; */
+
+  /* flex direction basically decides the directions for the flex-items */
+
+  /* Justify content :  */
+
+  /* flex-start, flex-end, center */
+
+  justify-content: center;
+
+  /* space-around, space-between space-evenly */
+
+  /* justify-content: space-evenly;
+ */
+
+  /* align-items : start, center, end */
+
+  align-items: center;
+
+  /* Gap property  */
+
+  gap: 20px;
+
+  /* flex-wrap */
+
+  flex-wrap: wrap;
+}
+
+.box {
+  border: 2px solid black;
+  padding: 8px;
+  margin: 8px;
+  background-color: brown;
+  height: 80px;
+  width: 80px;
+}
