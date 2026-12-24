@@ -1,0 +1,40 @@
+/* resetting the styles  */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /*   background-color: antiquewhite; */
+}
+
+body {
+  background-color: gray;
+}
+
+/* Media queries */
+
+h2 {
+  background-color: bisque;
+  color: red;
+}
+
+p {
+  color: goldenrod;
+}
+
+/* now the condition comes where we have to change the properties according to the screen size  */
+
+@media screen and (max-width: 768px) {
+  /* just write regular syntax  */
+
+  /* 0-768px  */
+  h2 {
+    background-color: aqua;
+    color: black;
+  }
+
+  p {
+    color: blue;
+    font-size: larger;
+  }
+}
