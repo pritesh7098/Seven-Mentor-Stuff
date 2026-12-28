@@ -1,0 +1,65 @@
+body {
+  background-color: bisque;
+}
+
+#container {
+  border: 2px solid;
+  padding: 80px;
+  background-color: azure;
+  height: 400px;
+
+  display: grid;
+
+  grid-template-rows: 100px 100px 100px;
+
+  grid-template-columns: 100px 100px 100px;
+
+  /* now all 3 rows and cols are set to the 100px now  */
+
+  /* justify-items: center;
+align-items: center; */
+}
+
+.Box {
+  border: 2px solid red;
+  padding: 20px;
+  margin: 20px;
+  background-color: aquamarine;
+  /*   width: 40px; */
+}
+
+.Box1 {
+  background-color: orange;
+
+  /* grid row start and grid column start properties: */
+
+  /*   grid-row-start: 1;
+  grid-column-start: 1; 
+  grid-row-end: 1;
+  grid-column-end: 4; */
+
+  /* shorthand property  */
+  grid-row: 1/1;
+  grid-column: 1/4;
+}
+
+.Box2 {
+  background-color: white;
+
+  grid-row: 2/4;
+  grid-column: 1/3;
+}
+
+.Box3 {
+  background-color: green;
+  grid-row: 2/4;
+  grid-column: 3/4;
+}
+
+.Box4 { 
+
+    background-color: aquamarine;
+    grid-row: 4/5;
+    grid-column: 1/4;
+
+}
