@@ -116,3 +116,90 @@ function UserName({ user }) {
     </div>
   );
 }
+
+<!-- --------------------------------- -->
+
+// Context api 
+
+const userContext = createContext(null);
+
+function App() {
+  const user = {
+    name: "rahul",
+  };
+
+  return (
+    <userContext.Provider value={user}>
+      <Dashboard />
+    </userContext.Provider>
+  );
+}
+
+export default App;
+
+/* ----------- */
+
+function Dashboard() {
+  return <Profile />;
+}
+
+function Profile() {
+  return <UserDetails />;
+}
+
+function UserDetails() {
+  return <UserName />;
+}
+
+function UserName() {
+  const user = useContext(userContext);
+
+  return <h2>{user.name}</h2>;
+}
+
+<!-- ----------------------------------------- -->
+
+
+// component composition
+
+// Dashboard comp having children
+
+function UserName({ user }) {
+  return (
+    <>
+      <h2>
+        user info : name : {user.name} , Address : {user.address}
+      </h2>
+    </>
+  );
+}
+
+function Dashboard({ children }) {
+  return (
+    <>
+      <h2>This is Dashboard</h2>
+
+      {children}
+    </>
+  );
+}
+
+//App comp
+
+function App() {
+  let user = {
+    name: "rahul",
+    address: "Pune",
+  };
+
+  return (
+    <>
+      <h1>Comp comp </h1>
+      <Dashboard>
+        <UserName user={user} />
+      </Dashboard>
+    </>
+  );
+}
+
+export default App;

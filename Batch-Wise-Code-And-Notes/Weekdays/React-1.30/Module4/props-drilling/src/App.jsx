@@ -6,6 +6,9 @@
 //   );
 // }
 
+import { createContext, useContext } from "react";
+import UserContext from "./context/UserContext";
+
 // export default App;
 
 // /* -------------- */
@@ -89,60 +92,78 @@
 
 // Props drilling with user name example
 
-function App() {
-  let user = {
-    name: "Sachin",
-    email: "sachin@gmail.com",
-  };
+// function App() {
+//   let user = {
+//     name: "Sachin",
+//     email: "sachin@gmail.com",
+//   };
 
-  return (
-    <>
-      <h1>This is APP Component </h1>
-      <Dashboard user={user} />
-    </>
-  );
-}
+//   return (
+//     <>
+//       <h1>This is APP Component </h1>
+//       <Dashboard user={user} />
+//     </>
+//   );
+// }
 
-export default App;
+// export default App;
 
 /* -------------------------------------- */
 
 // child components
 
-function Dashboard({ user }) {
+// function Dashboard({ user }) {
+//   return (
+//     <>
+//       <h1>This is Dashboard</h1>
+//       <Profile user={user} />
+//     </>
+//   );
+// }
+
+// function Profile({ user }) {
+//   return (
+//     <>
+//       <h1>This is Profile</h1>
+//       <h2>{user.name}</h2>
+//       <UserDetails user={user} />
+//     </>
+//   );
+// }
+
+// function UserDetails({ user }) {
+//   return (
+//     <>
+//       <h1>This is userDetails</h1>
+//       <UserName user={user} />
+//     </>
+//   );
+// }
+
+// function UserName({ user }) {
+//   return (
+//     <>
+//       <h1>This is final component ( User name ) </h1>
+//       <h2>Name : {user.name}</h2>
+//       <h2>Name : {user.email}</h2>
+//     </>
+//   );
+// }
+
+/* ------------------------------------------------ */
+
+// Context API
+
+/* function App() {
   return (
     <>
-      <h1>This is Dashboard</h1>
-      <Profile user={user} />
+      <h1>This is APP Component</h1>
+      <UserContext />
     </>
   );
 }
 
-function Profile({ user }) {
-  return (
-    <>
-      <h1>This is Profile</h1>
-      <h2>{user.name}</h2>
-      <UserDetails user={user} />
-    </>
-  );
-}
+export default App; */
 
-function UserDetails({ user }) {
-  return (
-    <>
-      <h1>This is userDetails</h1>
-      <UserName user={user} />
-    </>
-  );
-}
+/* ----------------------------------------------------- */
 
-function UserName({ user }) {
-  return (
-    <>
-      <h1>This is final component ( User name ) </h1>
-      <h2>Name : {user.name}</h2>
-      <h2>Name : {user.email}</h2>
-    </>
-  );
-}
