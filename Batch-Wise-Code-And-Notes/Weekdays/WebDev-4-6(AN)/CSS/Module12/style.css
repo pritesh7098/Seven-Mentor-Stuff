@@ -1,0 +1,54 @@
+/* #heading {
+  background-color: antiquewhite;
+}
+
+/* media query  
+
+
+@media screen and (min-width: 320px) {
+  #heading {
+    background-color: yellow;
+    font-size: larger;
+    font-weight: bolder;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #heading {
+    background-color: brown;
+  }
+} 
+
+ max-width used for desktop first   
+/* Min-width useed for mobile first */
+
+/* --------------------------------------------------- */
+
+#container {
+  border: 2px solid black;
+  padding: 20px;
+  border-radius: 0ch;
+  display: flex;
+  justify-content: space-between;
+  background-color: aqua;
+}
+
+/* for mobile screen hide the navbar */
+
+
+@media screen and (max-width: 768px) {
+  #container {
+    background-color: beige;
+    font-size: larger;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  #container {
+    background-color: blueviolet;
+  }
+
+  .navEle {
+    display: none;
+  }
+}
